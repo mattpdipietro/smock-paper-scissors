@@ -6,12 +6,9 @@
   --color-brand-red: #e5434e;
   --color-brand-yellow: #f5d02a;
   --color-brand-cream: #fff9ec;
-  /* ASSUMPTION: neutral paper tone for multiply blending */
   --color-brand-ink: #1d1d1f;
-  /* ASSUMPTION: logo black, slightly softened */
 
   --font-display: "Gochi Hand", cursive;
-  /* ASSUMPTION: stand-in for handwritten display face */
   --font-body: "Nunito", system-ui, sans-serif;
 }
 

@@ -12,7 +12,7 @@ export function Header() {
         <header className="sticky top-0 z-40 h-16 bg-brand-cream/90 backdrop-blur">
             <nav className="mx-auto flex h-full max-w-6xl items-center justify-between px-6">
                 <a href="#top" aria-label="Smock Paper Scissors home" className="shrink-0">
-                    <img src={brandArt.scissors} alt="" className="h-10 w-auto" />
+                    <img src={brandArt.smock} alt="" className="h-10 w-auto" />
                 </a>
 
                 <ul className="flex items-center gap-6 text-sm font-bold">
