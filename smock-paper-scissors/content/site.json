@@ -1,0 +1,22 @@
+{
+    "businessName": "Smock Paper Scissors LLC",
+    "tagline": "Art Education for Professional Mess Makers",
+    "email": "smockpaperscissors@example.com",
+    "inquiryUrl": "https://example.com/party-inquiry",
+    "social": [
+        {
+            "label": "Instagram",
+            "href": "https://www.instagram.com/smockpaperscissorsart"
+        },
+        {
+            "label": "Facebook",
+            "href": "https://www.facebook.com/profile.php?id=61582770107869"
+        }
+    ],
+    "instructor": {
+        "name": "Maggie DiPietro",
+        "role": "Founder & Lead Instructor",
+        "bio": "Hi mess makers! I'm Ms. Maggie and I've been a professional mess maker for almost 40 years. I have a Masters in education and spent the better part of ten years teaching high school social studies. I loved every minute of it, but just wanted to switch things up. Art has always been my personal passion and hobby. After I began volunteering teaching art at my daughter's kindergarten, I discovered how much I loved teaching art and teaching young children. Thus Smock, Paper, Scissors was born!",
+        "photo": "/uploads/instructor.jpg"
+    }
+}

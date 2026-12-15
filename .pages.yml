@@ -1,0 +1,210 @@
+media:
+  input: smock-paper-scissors/public/uploads
+  output: /uploads
+
+content:
+  - name: site
+    label: Site settings
+    type: file
+    path: smock-paper-scissors/content/site.json
+    format: json
+    fields:
+      - name: businessName
+        label: Business name
+        type: string
+        required: true
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: email
+        label: Contact email
+        type: string
+        required: true
+      - name: inquiryUrl
+        label: Party inquiry URL
+        type: string
+        required: true
+      - name: social
+        label: Social links
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Label
+            type: string
+            required: true
+          - name: href
+            label: URL
+            type: string
+            required: true
+      - name: instructor
+        label: Instructor
+        type: object
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: role
+            label: Role
+            type: string
+          - name: bio
+            label: Bio
+            type: text
+          - name: photo
+            label: Photo
+            type: image
+
+  - name: classes
+    label: After-school sessions
+    type: collection
+    path: smock-paper-scissors/content/classes
+    format: json
+    filename: "{fields.id}.json"
+    fields:
+      - name: id
+        label: URL ID (lowercase, no spaces)
+        type: string
+        required: true
+      - name: order
+        label: Display order
+        type: number
+        required: true
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: blurb
+        label: Description
+        type: text
+      - name: ageMin
+        label: Minimum age
+        type: number
+        required: true
+      - name: ageMax
+        label: Maximum age
+        type: number
+        required: true
+      - name: weeks
+        label: Number of weeks
+        type: select
+        options: ["6", "7", "8"]
+        required: true
+      - name: startDate
+        label: First session date
+        type: date
+        required: true
+      - name: weekday
+        label: Day of week
+        type: select
+        options: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
+        required: true
+      - name: startTime
+        label: Start time (e.g. 3:30 PM)
+        type: string
+        required: true
+      - name: endTime
+        label: End time (e.g. 4:30 PM)
+        type: string
+        required: true
+      - name: location
+        label: Location
+        type: string
+      - name: price
+        label: Price (USD)
+        type: number
+        required: true
+      - name: capacity
+        label: Max students
+        type: number
+        required: true
+      - name: registrationUrl
+        label: Stripe Payment Link (blank = not live)
+        type: string
+      - name: status
+        label: Status
+        type: select
+        options: [open, waitlist, full, coming-soon]
+        required: true
+      - name: accent
+        label: Accent color
+        type: select
+        options: [blue, red, yellow]
+        required: true
+
+  - name: parties
+    label: Birthday party packages
+    type: collection
+    path: smock-paper-scissors/content/parties
+    format: json
+    filename: "{fields.id}.json"
+    fields:
+      - name: id
+        label: URL ID
+        type: string
+        required: true
+      - name: order
+        label: Display order
+        type: number
+        required: true
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: description
+        label: Description
+        type: text
+      - name: durationMinutes
+        label: Duration (minutes)
+        type: number
+        required: true
+      - name: guestRange
+        label: Guest range (e.g. "up to 12")
+        type: string
+        required: true
+      - name: startingPrice
+        label: Starting price (USD)
+        type: number
+        required: true
+      - name: includes
+        label: What's included
+        type: string
+        list: true
+      - name: accent
+        label: Accent color
+        type: select
+        options: [blue, red, yellow]
+        required: true
+      - name: featured
+        label: Highlight this package
+        type: boolean
+
+  - name: gallery
+    label: Gallery
+    type: collection
+    path: smock-paper-scissors/content/gallery
+    format: json
+    filename: "{fields.id}.json"
+    fields:
+      - name: id
+        label: ID (lowercase, no spaces)
+        type: string
+        required: true
+      - name: order
+        label: Display order
+        type: number
+        required: true
+      - name: image
+        label: Image
+        type: image
+        required: true
+      - name: alt
+        label: Alt text (describe the image)
+        type: string
+        required: true
+      - name: caption
+        label: Caption
+        type: string
