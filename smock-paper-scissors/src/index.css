@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #1256c4;
+  --color-brand-lt-blue: #a4c2e5;
+  --color-brand-red: #e5434e;
+  --color-brand-yellow: #f5d02a;
+  --color-brand-cream: #fff9ec;
+  --color-brand-ink: #1d1d1f;
+
+  --font-display: "Gochi Hand", cursive;
+  --font-body: "Nunito", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    /* clears sticky header on anchor jumps */
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-brand-ink);
+  }
+}
