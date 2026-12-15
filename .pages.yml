@@ -26,11 +26,11 @@ content:
         required: true
       - name: social
         label: Social links
-        type: socialLink
+        component: socialLink
         list: true
       - name: instructor
         label: Instructor
-        type: Instructor
+        component: Instructor
 
 components:
   socialLink:
