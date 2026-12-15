@@ -33,8 +33,7 @@ content:
         type: Instructor
 
 components:
-  - name: socialLink
-    label: Social link
+  socialLink:
     type: object
     fields:
       - name: label
@@ -46,8 +45,7 @@ components:
         type: string
         required: true
 
-  - name: instructor
-    label: Instructor
+  instructor:
     type: object
     fields:
       - name: name
