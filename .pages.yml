@@ -3,6 +3,87 @@ media:
   output: /uploads
 
 content:
+  - name: classes
+    label: After-school sessions
+    type: collection
+    path: smock-paper-scissors/content/classes
+    format: json
+    filename: "{fields.id}.json"
+    fields:
+      - name: id
+        label: URL ID (lowercase, no spaces)
+        type: string
+        required: true
+      - name: order
+        label: Display order
+        type: number
+        required: true
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: blurb
+        label: Description
+        type: text
+      - name: ageMin
+        label: Minimum age
+        type: number
+        required: true
+      - name: ageMax
+        label: Maximum age
+        type: number
+        required: true
+      - name: weeks
+        label: Number of weeks
+        type: select
+        options: 
+          values: ["6", "7", "8"]
+        required: true
+      - name: startDate
+        label: First session date
+        type: date
+        required: true
+      - name: weekday
+        label: Day of week
+        type: select
+        options: 
+          values: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
+        required: true
+      - name: startTime
+        label: Start time (e.g. 3:30 PM)
+        type: string
+        required: true
+      - name: endTime
+        label: End time (e.g. 4:30 PM)
+        type: string
+        required: true
+      - name: location
+        label: Location
+        type: string
+      - name: price
+        label: Price (USD)
+        type: number
+        required: true
+      - name: capacity
+        label: Max students
+        type: number
+        required: true
+      - name: registrationUrl
+        label: Stripe Payment Link (blank = not live)
+        type: string
+      - name: status
+        label: Status
+        type: select
+        options: 
+          values: [open, waitlist, full, coming-soon]
+        required: true
+      - name: accent
+        label: Accent color
+        type: select
+        options: 
+          values: [blue, red, yellow]
+        required: true
+        
   - name: site
     label: Site settings
     type: file
@@ -30,7 +111,7 @@ content:
         list: true
       - name: instructor
         label: Instructor
-        component: Instructor
+        component: instructor
 
 components:
   socialLink:
