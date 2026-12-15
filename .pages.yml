@@ -83,6 +83,84 @@ content:
         options: 
           values: [blue, red, yellow]
         required: true
+
+  - name: parties
+    label: Birthday party packages
+    type: collection
+    path: smock-paper-scissors/content/parties
+    format: json
+    filename: "{fields.id}.json"
+    fields:
+      - name: id
+        label: URL ID
+        type: string
+        required: true
+      - name: order
+        label: Display order
+        type: number
+        required: true
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: description
+        label: Description
+        type: text
+      - name: durationMinutes
+        label: Duration (minutes)
+        type: number
+        required: true
+      - name: guestRange
+        label: Guest range (e.g. "up to 12")
+        type: string
+        required: true
+      - name: startingPrice
+        label: Starting price (USD)
+        type: number
+        required: true
+      - name: includes
+        label: What's included
+        type: string
+        list: true
+      - name: accent
+        label: Accent color
+        type: select
+        options: 
+          values: [blue, red, yellow]
+        required: true
+      - name: featured
+        label: Highlight this package
+        type: boolean
+
+  - name: gallery
+    label: Gallery
+    type: collection
+    path: smock-paper-scissors/content/gallery
+    format: json
+    filename: "{fields.id}.json"
+    fields:
+      - name: id
+        label: ID (lowercase, no spaces)
+        type: string
+        required: true
+      - name: order
+        label: Display order
+        type: number
+        required: true
+      - name: image
+        label: Image
+        type: image
+        required: true
+      - name: alt
+        label: Alt text (describe the image)
+        type: string
+        required: true
+      - name: caption
+        label: Caption
+        type: string
         
   - name: site
     label: Site settings
